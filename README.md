@@ -141,6 +141,8 @@ src/
     documents/<name>.yaml        # one file per record. A date in the name is YYYY-MM-DD, after the name
     pages/en/<slug>.md           # prose pages: Act 170, CESA, history, participate, accessibility
     questions/<slug>.md          # planned
+  agendas/2026-12-07.md          # source for the December 7, 2026 notice. The posted file is the PDF
+  agendas/notice.css
   domain/                        # classes listed above, and schemas.ts
   persistence/                   # loaders from content files to domain objects
   pages/                         # thin Astro routes that load domain objects
@@ -207,6 +209,8 @@ Before a change to layout or components, do the checks in [AGENTS.md](AGENTS.md)
 **Change a state deadline.** Edit `state-deadlines.yaml` and update that entry's `updatedOn`. The home page and deadlines page read from it. The Act 170 page and the key dates at the top of this file are written out by hand, so change them too.
 
 **Post an agenda.** Export the Google Doc to PDF and put it in `public/documents/`. Add that PDF as a record in `src/content/documents/`, with its path (like `/documents/agenda-2026-10-20.pdf`) and its size. Set `kind` to `committee`. In the meeting file, set `agenda.documentId` to that record and set `postedAt`. Do not also put it in `documentIds`. The records page leaves agendas off. Merge before the deadline. `pnpm check:deadlines` says how much time is left.
+
+The December 7, 2026 notice is written in `src/agendas/2026-12-07.md` and styled with `src/agendas/notice.css`. Render that Markdown to HTML with Pandoc, then print the HTML to `public/documents/agenda-2026-12-07.pdf`. Links in that notice go to files on this site.
 
 **Post minutes.** Put the minutes file in `public/documents/` as `minutes-YYYY-MM-DD.pdf`, or `minutes-YYYY-MM-DD-draft.pdf` while it is a draft. Name the record the same way: `minutes-YYYY-MM-DD.yaml`, or `minutes-YYYY-MM-DD-draft.yaml`. In the meeting file, add `minutes` with status `draft`, `postedAt`, and `documentId`. Set `kind` to `committee`. The records page leaves minutes off. When the committee approves them, change the status to `approved` and set `approvedOn`. Never delete posted minutes within one year of the meeting.
 
