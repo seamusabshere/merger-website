@@ -1,7 +1,7 @@
 kind: regular
 startsAt: "2026-12-07T16:00:00-05:00"
 endsAt: "2026-12-07T17:30:00-05:00"
-updatedOn: "2026-12-01"
+updatedOn: "2026-12-07"
 
 physicalLocation:
   name: Burlington School District Central Office
@@ -22,3 +22,4 @@ agenda:
 
 documentIds:
   - revised-committee-work-plan-2026-12-01
+  - regional-asset-mapping-2026-12-07
