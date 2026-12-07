@@ -228,7 +228,7 @@ export class Committee {
   }
 
   upcomingMeetings({ now }: { now: VermontTime }): Meeting[] {
-    return this.meetings.filter((meeting) => !meeting.hasStarted({ now }));
+    return this.meetings.filter((meeting) => !meeting.hasEnded({ now }));
   }
 
   nextMeeting({ now }: { now: VermontTime }): Meeting | undefined {
@@ -236,7 +236,7 @@ export class Committee {
   }
 
   pastMeetings({ now }: { now: VermontTime }): Meeting[] {
-    return this.meetings.filter((meeting) => meeting.hasStarted({ now })).reverse();
+    return this.meetings.filter((meeting) => meeting.hasEnded({ now })).reverse();
   }
 
   meetingsUsing({ document }: { document: Document }): Meeting[] {
