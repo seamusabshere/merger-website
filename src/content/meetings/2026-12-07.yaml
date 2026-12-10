@@ -1,7 +1,7 @@
 kind: regular
 startsAt: "2026-12-07T16:00:00-05:00"
 endsAt: "2026-12-07T17:30:00-05:00"
-updatedOn: "2026-12-07"
+updatedOn: "2026-12-10"
 
 physicalLocation:
   name: Burlington School District Central Office
@@ -20,6 +20,13 @@ agenda:
   postedAt: "2026-12-01T10:26:00-05:00"
   documentId: meeting-notice-2026-12-07
 
+recording:
+  url: https://drive.google.com/file/d/1iFqLhAlCT0TirtUsS03PkaOfddVFdHZZ/view
+  host: Google Drive
+  postedAt: "2026-12-10T11:23:00-05:00"
+
 documentIds:
   - revised-committee-work-plan-2026-12-01
   - regional-asset-mapping-2026-12-07
+  - regional-asset-mapping-dashboard-2026-12-10
+  - south-burlington-regional-asset-mapping
